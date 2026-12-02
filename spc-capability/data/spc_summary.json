@@ -1,0 +1,35 @@
+{
+  "characteristic": "Bore diameter (mm)",
+  "nominal": 50.0,
+  "lsl": 49.95,
+  "usl": 50.05,
+  "design": "25 subgroups x 5 = 125 measurements, time order, simulated",
+  "grand_mean_mm": 49.9977,
+  "xbarbar_mm": 49.9977,
+  "rbar_mm": 0.0227,
+  "xbar_ucl_mm": 50.0108,
+  "xbar_lcl_mm": 49.9846,
+  "r_ucl_mm": 0.0481,
+  "r_lcl_mm": 0.0,
+  "nelson_rule1_subgroups_beyond_3sigma": [
+    19
+  ],
+  "sigma_within_mm": 0.0098,
+  "sigma_overall_mm": 0.0109,
+  "Cp": 1.7,
+  "Cpk": 1.63,
+  "Cpu": 1.78,
+  "Cpl": 1.63,
+  "Pp": 1.53,
+  "Ppk": 1.46,
+  "Ppu": 1.61,
+  "Ppl": 1.46,
+  "stable_excluding_shift_18_20": {
+    "n": 110,
+    "mean_mm": 49.9963,
+    "sigma_within_mm": 0.0101,
+    "Cp": 1.64,
+    "Cpk": 1.52
+  },
+  "verdict": "Capable on the numbers (Cpk 1.63, Ppk 1.46 \u2014 both > 1.33) BUT NOT STABLE: subgroup 19 breaks Nelson Rule 1 and subgroups 18-20 show a +0.012 mm shift. Do not quote Cpk as final until the shift is fixed; stable-only Cpk 1.52 is the honest target."
+}
