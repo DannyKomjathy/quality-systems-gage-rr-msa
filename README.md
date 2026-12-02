@@ -1,6 +1,6 @@
 # Quality Systems Engineering — Project 1: Gage R&R / Measurement System Analysis
 
-**Status: built locally, not yet published to GitHub. Danny to publish / sign in.**
+Status: published 2026-12-02 — https://github.com/DannyKomjathy/quality-systems-gage-rr-msa (public).
 
 ## The question
 Can we trust the bore-diameter measurements before we blame the process?
@@ -12,20 +12,20 @@ not operator training — operator means differ by only ~0.003 mm.
 
 ## Stack — the Tesla Quality Systems stack, verified from Tesla postings
 - **MySQL 8.0** — the MES-like source of truth (`sql/01_schema_mysql.sql`,
-  `sql/02_analysis_queries_mysql.sql`). Tesla postings name MySQL + MES explicitly.
+`sql/02_analysis_queries_mysql.sql`). Tesla postings name MySQL + MES explicitly.
 - **Python** — simulation (seed 42) + crossed-ANOVA variance components
-  (`python/generate_and_analyze.py`, reproducible).
+(`python/generate_and_analyze.py`, reproducible).
 - **Minitab or JMP** — the statistics, step-by-step in
-  `minitab-jmp/gage_rr_walkthrough.md`. Both have 30-day trials.
-  Tesla postings list “Minitab, JMP or other statistical software” as preferred.
+`minitab-jmp/gage_rr_walkthrough.md`. Both have 30-day trials.
+Tesla postings list “Minitab, JMP or other statistical software” as preferred.
 - **Methods:** AIAG MSA-4 crossed Gage R&R, %Study Variation, %Tolerance,
-  number of distinct categories, repeatability vs reproducibility.
+number of distinct categories, repeatability vs reproducibility.
 
 ## Data — simulated, labelled everywhere
 - Characteristic: bore diameter, nominal 50.000 mm, spec 49.950–50.050 mm.
 - Design: 10 parts × 3 operators × 3 trials = 90 measurements.
 - File: `data/gage_rr_measurements.csv`. `true_part_mm` is simulation ground
-  truth only — never imported into Minitab/JMP.
+truth only — never imported into Minitab/JMP.
 - **No Tesla, supplier, or customer data are used.**
 
 ## Results
@@ -42,3 +42,31 @@ python3 python/generate_and_analyze.py
 ## Next project
 Project 2 (already agreed): SPC + process capability dashboard — X-bar/R,
 I-MR, Cp/Cpk/Pp/Ppk by shift/machine/operator, built on the same MySQL pattern.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
