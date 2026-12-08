@@ -1,0 +1,67 @@
+{
+  "note": "SIMULATED data from Projects 1-2 only. Alpha 0.05, two-sided unless stated.",
+  "H1_operator_anova": {
+    "operator_means_mm": {
+      "A": 49.9947,
+      "B": 49.992,
+      "C": 49.9946
+    },
+    "max_mean_difference_mm": 0.0027,
+    "F": 0.256,
+    "p_value": 0.7749,
+    "eta_squared": 0.0058,
+    "levene_p": 0.5063,
+    "shapiro_p_by_operator": {
+      "A": 0.3342,
+      "B": 0.3193,
+      "C": 0.3012
+    },
+    "conclusion": "No statistically significant operator mean difference at alpha 0.05"
+  },
+  "H2_shift_ttest": {
+    "shift_n": 15,
+    "rest_n": 110,
+    "shift_mean_mm": 50.0075,
+    "rest_mean_mm": 49.9963,
+    "difference_mm": 0.0112,
+    "welch_t": 4.836,
+    "p_value": 8.794994358180948e-05,
+    "cohens_d": 1.092,
+    "vs_baseline_1_17": {
+      "difference_mm": 0.0109,
+      "welch_t": 4.616,
+      "p_value": 0.00012319550466705816
+    },
+    "levene_p": 0.4057,
+    "shapiro_p_shift": 0.5129,
+    "shapiro_p_rest": 0.0012,
+    "caveat": "The shift was INSERTED in the Project 2 simulation (+0.012 mm). A small p-value confirms the test can detect a shift of this size; it does not discover a cause."
+  },
+  "H3_regression_vs_time_all_125": {
+    "n": 125,
+    "slope_mm_per_subgroup": 0.00011,
+    "intercept_mm": 49.9963,
+    "r_value": 0.071,
+    "r_squared": 0.005,
+    "p_value": 0.4289744144750718,
+    "std_err": 0.00013
+  },
+  "H3_regression_vs_time_baseline_1_17_only": {
+    "n": 85,
+    "slope_mm_per_subgroup": 1e-05,
+    "intercept_mm": 49.9965,
+    "r_value": 0.007,
+    "r_squared": 0.0,
+    "p_value": 0.9505974065027838,
+    "std_err": 0.00023
+  },
+  "H4_regression_vs_true_part": {
+    "n": 90,
+    "slope": 1.008,
+    "intercept_mm": -0.42,
+    "r_value": 0.97,
+    "r_squared": 0.941,
+    "p_value": 5.833334861975437e-56,
+    "interpretation": "Slope near 1 and high R^2: the gauge tracks real part differences; the noise is in the scatter, not in a systematic distortion."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "note": "SIMULATED DOE. Effect sizes in the docstring are ASSUMED inputs, not measured from a real process. The analysis recovers the effects put in; a real run must confirm them.",
+  "design": "2^3 full factorial, 3 replicates, 24 runs, seed 77, run order randomised",
+  "factors": {
+    "A_fixturing": "manual seating (-1) vs locating fixture + seating stop (+1)",
+    "B_probe_path": "ad-hoc probe path (-1) vs standardised probe path (+1)",
+    "C_gauge_state": "worn probe / calibration due (-1) vs fresh probe, just calibrated (+1)"
+  },
+  "assumed_effects_mm": {
+    "intercept": 0.007,
+    "A": -0.002,
+    "B": -0.0015,
+    "C": -0.0025,
+    "AB": 0.0,
+    "AC": -0.001,
+    "BC": 0.0,
+    "ABC": 0.0
+  },
+  "noise_sd_mm": 0.0015,
+  "response": "absolute measurement error |measured - true| (mm), lower is better",
+  "grand_mean_abs_error_mm": 0.007,
+  "effects": {
+    "intercept": {
+      "coefficient_mm": 0.00698,
+      "effect_mm": null,
+      "se_mm": 0.0004,
+      "t": 17.37,
+      "p_value": 8.313127963788247e-12,
+      "significant_at_0.05": true
+    },
+    "A": {
+      "coefficient_mm": -0.00214,
+      "effect_mm": -0.00428,
+      "se_mm": 0.0004,
+      "t": -5.33,
+      "p_value": 6.724440785088603e-05,
+      "significant_at_0.05": true
+    },
+    "B": {
+      "coefficient_mm": -0.00148,
+      "effect_mm": -0.00295,
+      "se_mm": 0.0004,
+      "t": -3.67,
+      "p_value": 0.0020555679304581354,
+      "significant_at_0.05": true
+    },
+    "C": {
+      "coefficient_mm": -0.00239,
+      "effect_mm": -0.00478,
+      "se_mm": 0.0004,
+      "t": -5.96,
+      "p_value": 2.0132955449669865e-05,
+      "significant_at_0.05": true
+    },
+    "AB": {
+      "coefficient_mm": 0.00026,
+      "effect_mm": 0.00052,
+      "se_mm": 0.0004,
+      "t": 0.64,
+      "p_value": 0.5291264591073794,
+      "significant_at_0.05": false
+    },
+    "AC": {
+      "coefficient_mm": -0.00066,
+      "effect_mm": -0.00132,
+      "se_mm": 0.0004,
+      "t": -1.64,
+      "p_value": 0.12063172628829522,
+      "significant_at_0.05": false
+    },
+    "BC": {
+      "coefficient_mm": 0.00054,
+      "effect_mm": 0.00108,
+      "se_mm": 0.0004,
+      "t": 1.35,
+      "p_value": 0.19614925797229943,
+      "significant_at_0.05": false
+    },
+    "ABC": {
+      "coefficient_mm": -0.00011,
+      "effect_mm": -0.00022,
+      "se_mm": 0.0004,
+      "t": -0.27,
+      "p_value": 0.7907768450945514,
+      "significant_at_0.05": false
+    }
+  },
+  "residual_sd_mm": 0.002,
+  "r_squared": 0.837,
+  "best_setting": {
+    "A": 1,
+    "B": 1,
+    "C": 1,
+    "mean_abs_error_mm": 0.001
+  },
+  "worst_setting": {
+    "A": -1,
+    "B": -1,
+    "C": -1,
+    "mean_abs_error_mm": 0.0132
+  },
+  "recommendation": "Run at A=+1 (locating fixture + seating stop), B=+1 (standardised probe path), C=+1 (fresh probe, just calibrated). Verify in a real run: repeat the 8-run design on real parts, re-run the Gage R&R, and check the top PFMEA actions (F09, F03) actually move."
+}
