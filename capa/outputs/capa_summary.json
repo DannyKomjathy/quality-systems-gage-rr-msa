@@ -1,0 +1,198 @@
+{
+  "note": "SIMULATED. 90 NCRs generated with seed 202. No Tesla / supplier / customer data. Reference date 2026-12-07. PFMEA IDs and severities are from Project 3.",
+  "as_of": "2026-12-07",
+  "seed": 202,
+  "n_ncr": 90,
+  "status": {
+    "closed": 46,
+    "open": 44,
+    "closed_pct": 51.1,
+    "open_pct": 48.9
+  },
+  "overdue": {
+    "n": 21,
+    "pct_of_all": 23.3,
+    "pct_of_open": 47.7,
+    "definition": "open and past its due date as of 2026-12-07"
+  },
+  "closed_late": {
+    "n": 15,
+    "pct_of_closed": 32.6,
+    "definition": "closed after its due date (late closure, not an open overdue item)"
+  },
+  "linked_to_8d": {
+    "n": 21,
+    "pct": 23.3
+  },
+  "time_to_close_days": {
+    "n_closed": 46,
+    "median": 14.0,
+    "mean": 14.3,
+    "min": 2,
+    "max": 27
+  },
+  "pareto": [
+    {
+      "pfmea_id": "F14",
+      "defect_type": "SPC out-of-control signal ignored",
+      "count": 16,
+      "pct": 17.8
+    },
+    {
+      "pfmea_id": "F03",
+      "defect_type": "Part not fully seated / cocked in fixture",
+      "count": 15,
+      "pct": 16.7
+    },
+    {
+      "pfmea_id": "F09",
+      "defect_type": "Poor repeatability \u2014 same part, different reading on re-measure",
+      "count": 12,
+      "pct": 13.3
+    },
+    {
+      "pfmea_id": "F10",
+      "defect_type": "Manual data-entry error",
+      "count": 11,
+      "pct": 12.2
+    },
+    {
+      "pfmea_id": "F07",
+      "defect_type": "Probe path differs between operators",
+      "count": 7,
+      "pct": 7.8
+    },
+    {
+      "pfmea_id": "F01",
+      "defect_type": "Bore dirty \u2014 chips / coolant / oil residue",
+      "count": 7,
+      "pct": 7.8
+    },
+    {
+      "pfmea_id": "F06",
+      "defect_type": "Gauge probe worn / calibration drifted",
+      "count": 5,
+      "pct": 5.6
+    },
+    {
+      "pfmea_id": "F02",
+      "defect_type": "Wrong part measured (part mix-up)",
+      "count": 5,
+      "pct": 5.6
+    },
+    {
+      "pfmea_id": "F13",
+      "defect_type": "Good part rejected \u2014 false reject",
+      "count": 4,
+      "pct": 4.4
+    },
+    {
+      "pfmea_id": "F08",
+      "defect_type": "Part not temperature-soaked",
+      "count": 3,
+      "pct": 3.3
+    },
+    {
+      "pfmea_id": "F04",
+      "defect_type": "Clamping force varies, distorts bore",
+      "count": 2,
+      "pct": 2.2
+    },
+    {
+      "pfmea_id": "F11",
+      "defect_type": "Result recorded against wrong part / operator",
+      "count": 1,
+      "pct": 1.1
+    },
+    {
+      "pfmea_id": "F12",
+      "defect_type": "Bad part accepted \u2014 escape to next operation",
+      "count": 1,
+      "pct": 1.1
+    },
+    {
+      "pfmea_id": "F05",
+      "defect_type": "Fixture / locating pin worn",
+      "count": 1,
+      "pct": 1.1
+    }
+  ],
+  "top_3_defect_types_share_pct": 47.8,
+  "open_aging_buckets_days": {
+    "0-7 days": 11,
+    "8-14 days": 7,
+    "15-30 days": 13,
+    ">30 days": 13
+  },
+  "dispositions": {
+    "rework": {
+      "count": 43,
+      "pct": 47.8
+    },
+    "use-as-is": {
+      "count": 32,
+      "pct": 35.6
+    },
+    "scrap": {
+      "count": 10,
+      "pct": 11.1
+    },
+    "return": {
+      "count": 5,
+      "pct": 5.6
+    }
+  },
+  "by_operator": {
+    "A": 37,
+    "B": 32,
+    "C": 21
+  },
+  "recurrent_failure_modes_3plus_in_30_days": [
+    {
+      "pfmea_id": "F01",
+      "count_in_30_days": 3,
+      "window_start": "2026-08-18"
+    },
+    {
+      "pfmea_id": "F02",
+      "count_in_30_days": 3,
+      "window_start": "2026-11-23"
+    },
+    {
+      "pfmea_id": "F03",
+      "count_in_30_days": 3,
+      "window_start": "2026-08-04"
+    },
+    {
+      "pfmea_id": "F06",
+      "count_in_30_days": 4,
+      "window_start": "2026-11-06"
+    },
+    {
+      "pfmea_id": "F07",
+      "count_in_30_days": 4,
+      "window_start": "2026-10-07"
+    },
+    {
+      "pfmea_id": "F08",
+      "count_in_30_days": 3,
+      "window_start": "2026-11-18"
+    },
+    {
+      "pfmea_id": "F09",
+      "count_in_30_days": 3,
+      "window_start": "2026-09-02"
+    },
+    {
+      "pfmea_id": "F10",
+      "count_in_30_days": 3,
+      "window_start": "2026-09-11"
+    },
+    {
+      "pfmea_id": "F14",
+      "count_in_30_days": 5,
+      "window_start": "2026-10-01"
+    }
+  ],
+  "project_4_link": "One F14 NCR is the Project 4 8D walkthrough case (SPC shift, subgroups 18-20, subgroup 19 mean 50.0131 mm, observed shift +0.0109 mm). That 8D is a walkthrough, not a real investigation."
+}
