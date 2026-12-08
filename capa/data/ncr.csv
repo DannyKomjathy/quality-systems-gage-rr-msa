@@ -1,0 +1,91 @@
+ncr_id,date_opened,defect_type,pfmea_id,severity,part_serial,operator,station,disposition,status,due_date,date_closed,days_to_close,overdue,closed_late,eight_d_id,corrective_action
+NCR-2026-001,2026-11-26,Probe path differs between operators,F07,8,SN-15751,B,ST-1,use-as-is,open,2026-12-10,,,no,no,,Standardise probe path in work instruction
+NCR-2026-002,2026-07-15,Bore dirty — chips / coolant / oil residue,F01,7,SN-16265,A,ST-3,rework,closed,2026-07-29,2026-07-19,4,no,no,,Write cleaning step into work instruction
+NCR-2026-003,2026-11-25,Good part rejected — false reject,F13,6,SN-17309,B,ST-1,rework,open,2026-12-09,,,no,no,,Borderline-part rule; track false-reject rate
+NCR-2026-004,2026-11-06,Manual data-entry error,F10,7,SN-17673,C,ST-3,rework,closed,2026-11-20,2026-11-28,22,no,yes,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-005,2026-11-02,Probe path differs between operators,F07,8,SN-12026,B,ST-3,use-as-is,open,2026-11-16,,,yes,no,,Standardise probe path in work instruction
+NCR-2026-006,2026-08-25,Bore dirty — chips / coolant / oil residue,F01,7,SN-14074,B,ST-2,return,closed,2026-09-08,2026-09-19,25,no,yes,,Write cleaning step into work instruction
+NCR-2026-007,2026-11-06,Gauge probe worn / calibration drifted,F06,9,SN-17277,A,ST-3,rework,closed,2026-11-20,2026-11-14,8,no,no,,Master-part check at shift start; recalibrate on failed check
+NCR-2026-008,2026-09-21,Good part rejected — false reject,F13,6,SN-18938,B,ST-3,use-as-is,closed,2026-10-05,2026-10-05,14,no,no,,Borderline-part rule; track false-reject rate
+NCR-2026-009,2026-10-14,Part not fully seated / cocked in fixture,F03,8,SN-15225,B,ST-2,rework,closed,2026-10-28,2026-10-26,12,no,no,,Add seating stop + seating check to work instruction
+NCR-2026-010,2026-11-27,Wrong part measured (part mix-up),F02,8,SN-18694,A,ST-3,rework,open,2026-12-11,,,no,no,,Scan / read back part ID before measuring
+NCR-2026-011,2026-10-31,Probe path differs between operators,F07,8,SN-18842,C,ST-3,use-as-is,closed,2026-11-14,2026-11-27,27,no,yes,,Standardise probe path in work instruction
+NCR-2026-012,2026-11-16,"Clamping force varies, distorts bore",F04,7,SN-18456,B,ST-2,rework,open,2026-11-30,,,yes,no,,Specify clamping force / torque-limited clamp
+NCR-2026-013,2026-11-12,SPC out-of-control signal ignored — subgroups 18-20 shift +0.012 mm,F14,9,SN-10721,A,ST-2,scrap,open,2026-12-12,,,no,no,"8D-2026-001 (Project 4 walkthrough: SPC shift, subgroups 18-20)",Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-014,2026-11-01,Probe path differs between operators,F07,8,SN-15692,B,ST-2,use-as-is,open,2026-11-15,,,yes,no,,Standardise probe path in work instruction
+NCR-2026-015,2026-11-04,SPC out-of-control signal ignored,F14,9,SN-14069,A,ST-3,return,open,2026-12-04,,,yes,no,8D-2026-002,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-016,2026-09-07,SPC out-of-control signal ignored,F14,9,SN-10942,B,ST-2,rework,closed,2026-09-21,2026-09-12,5,no,no,,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-017,2026-11-15,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-13430,A,ST-3,scrap,open,2026-12-15,,,no,no,8D-2026-003,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-018,2026-08-18,Bore dirty — chips / coolant / oil residue,F01,7,SN-15313,C,ST-3,rework,closed,2026-09-01,2026-08-25,7,no,no,,Write cleaning step into work instruction
+NCR-2026-019,2026-12-07,Wrong part measured (part mix-up),F02,8,SN-11887,C,ST-1,scrap,open,2026-12-21,,,no,no,,Scan / read back part ID before measuring
+NCR-2026-020,2026-11-02,Manual data-entry error,F10,7,SN-11791,A,ST-2,rework,open,2026-11-16,,,yes,no,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-021,2026-11-22,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-13013,C,ST-2,use-as-is,open,2026-12-22,,,no,no,8D-2026-004,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-022,2026-11-20,Part not temperature-soaked,F08,7,SN-13590,A,ST-3,rework,open,2026-12-04,,,yes,no,,Require soak time; log part temperature
+NCR-2026-023,2026-05-28,Manual data-entry error,F10,7,SN-11379,A,ST-3,use-as-is,closed,2026-06-11,2026-06-23,26,no,yes,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-024,2026-08-11,SPC out-of-control signal ignored,F14,9,SN-15771,A,ST-1,rework,open,2026-09-10,,,yes,no,8D-2026-005,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-025,2026-12-02,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-12539,B,ST-1,use-as-is,open,2027-01-01,,,no,no,8D-2026-006,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-026,2026-10-31,SPC out-of-control signal ignored,F14,9,SN-15736,A,ST-3,rework,closed,2026-11-30,2026-11-20,20,no,no,8D-2026-007,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-027,2026-11-22,Part not fully seated / cocked in fixture,F03,8,SN-16233,C,ST-2,rework,open,2026-12-06,,,yes,no,,Add seating stop + seating check to work instruction
+NCR-2026-028,2026-10-17,SPC out-of-control signal ignored,F14,9,SN-16184,A,ST-1,scrap,open,2026-10-31,,,yes,no,,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-029,2026-10-07,Probe path differs between operators,F07,8,SN-12932,C,ST-2,use-as-is,closed,2026-10-21,2026-10-12,5,no,no,,Standardise probe path in work instruction
+NCR-2026-030,2026-11-12,Bore dirty — chips / coolant / oil residue,F01,7,SN-15742,B,ST-2,scrap,open,2026-11-26,,,yes,no,,Write cleaning step into work instruction
+NCR-2026-031,2026-09-21,Wrong part measured (part mix-up),F02,8,SN-14276,C,ST-1,scrap,closed,2026-10-05,2026-09-23,2,no,no,,Scan / read back part ID before measuring
+NCR-2026-032,2026-10-24,Result recorded against wrong part / operator,F11,8,SN-18730,A,ST-2,rework,open,2026-11-07,,,yes,no,,Link record to scanned part ID
+NCR-2026-033,2026-11-02,Part not fully seated / cocked in fixture,F03,8,SN-11022,C,ST-3,rework,open,2026-11-16,,,yes,no,,Add seating stop + seating check to work instruction
+NCR-2026-034,2026-10-02,Part not fully seated / cocked in fixture,F03,8,SN-14004,A,ST-1,rework,closed,2026-10-16,2026-10-22,20,no,yes,,Add seating stop + seating check to work instruction
+NCR-2026-035,2026-12-03,Bad part accepted — escape to next operation,F12,10,SN-10210,B,ST-1,scrap,open,2027-01-02,,,no,no,8D-2026-008,"Hold borderline parts; second measurement, second operator"
+NCR-2026-036,2026-12-03,SPC out-of-control signal ignored,F14,9,SN-16850,A,ST-1,rework,open,2027-01-02,,,no,no,8D-2026-009,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-037,2026-10-07,Manual data-entry error,F10,7,SN-15909,B,ST-2,rework,closed,2026-10-21,2026-10-19,12,no,no,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-038,2026-09-23,Gauge probe worn / calibration drifted,F06,9,SN-15575,A,ST-2,use-as-is,closed,2026-10-23,2026-10-06,13,no,no,8D-2026-010,Master-part check at shift start; recalibrate on failed check
+NCR-2026-039,2026-09-02,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-14419,B,ST-3,scrap,closed,2026-09-16,2026-09-05,3,no,no,,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-040,2026-11-15,SPC out-of-control signal ignored,F14,9,SN-11610,C,ST-3,rework,open,2026-11-29,,,yes,no,,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-041,2026-09-21,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-15464,B,ST-3,use-as-is,closed,2026-10-21,2026-10-07,16,no,no,8D-2026-011,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-042,2026-12-01,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-10116,A,ST-3,rework,open,2026-12-31,,,no,no,8D-2026-012,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-043,2026-11-24,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-14979,A,ST-2,return,open,2026-12-08,,,no,no,,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-044,2026-06-24,SPC out-of-control signal ignored,F14,9,SN-10904,C,ST-2,use-as-is,open,2026-07-24,,,yes,no,8D-2026-013,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-045,2026-10-13,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-15821,A,ST-1,rework,closed,2026-10-27,2026-10-27,14,no,no,,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-046,2026-10-31,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-15584,A,ST-3,scrap,closed,2026-11-30,2026-11-10,10,no,no,8D-2026-014,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-047,2026-09-02,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-14309,B,ST-1,rework,closed,2026-09-16,2026-09-04,2,no,no,,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-048,2026-10-01,SPC out-of-control signal ignored,F14,9,SN-10420,A,ST-3,use-as-is,closed,2026-10-31,2026-10-19,18,no,no,8D-2026-015,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-049,2026-12-02,Manual data-entry error,F10,7,SN-15891,B,ST-1,rework,closed,2026-12-16,2026-12-07,5,no,no,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-050,2026-10-06,Part not fully seated / cocked in fixture,F03,8,SN-16835,C,ST-2,use-as-is,closed,2026-10-20,2026-10-10,4,no,no,,Add seating stop + seating check to work instruction
+NCR-2026-051,2026-11-23,Wrong part measured (part mix-up),F02,8,SN-13548,A,ST-2,use-as-is,open,2026-12-07,,,no,no,,Scan / read back part ID before measuring
+NCR-2026-052,2026-10-25,Part not fully seated / cocked in fixture,F03,8,SN-11972,B,ST-2,use-as-is,open,2026-11-08,,,yes,no,,Add seating stop + seating check to work instruction
+NCR-2026-053,2026-11-29,Bore dirty — chips / coolant / oil residue,F01,7,SN-16648,A,ST-1,rework,open,2026-12-13,,,no,no,,Write cleaning step into work instruction
+NCR-2026-054,2026-11-06,Manual data-entry error,F10,7,SN-13377,C,ST-2,rework,closed,2026-11-20,2026-11-20,14,no,no,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-055,2026-11-19,Gauge probe worn / calibration drifted,F06,9,SN-13693,B,ST-2,rework,open,2026-12-03,,,yes,no,,Master-part check at shift start; recalibrate on failed check
+NCR-2026-056,2026-08-16,Part not fully seated / cocked in fixture,F03,8,SN-17452,C,ST-3,use-as-is,open,2026-08-30,,,yes,no,,Add seating stop + seating check to work instruction
+NCR-2026-057,2026-11-19,Part not fully seated / cocked in fixture,F03,8,SN-12727,A,ST-1,return,open,2026-12-03,,,yes,no,,Add seating stop + seating check to work instruction
+NCR-2026-058,2026-12-04,Part not fully seated / cocked in fixture,F03,8,SN-11984,B,ST-1,rework,open,2026-12-18,,,no,no,,Add seating stop + seating check to work instruction
+NCR-2026-059,2026-11-27,Gauge probe worn / calibration drifted,F06,9,SN-16347,B,ST-2,rework,closed,2026-12-11,2026-12-07,10,no,no,,Master-part check at shift start; recalibrate on failed check
+NCR-2026-060,2026-10-06,Good part rejected — false reject,F13,6,SN-12640,B,ST-3,use-as-is,closed,2026-10-20,2026-10-20,14,no,no,,Borderline-part rule; track false-reject rate
+NCR-2026-061,2026-11-10,Part not fully seated / cocked in fixture,F03,8,SN-10415,B,ST-2,rework,closed,2026-11-24,2026-11-30,20,no,yes,,Add seating stop + seating check to work instruction
+NCR-2026-062,2026-10-26,SPC out-of-control signal ignored,F14,9,SN-14582,C,ST-3,rework,closed,2026-11-09,2026-11-03,8,no,no,,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-063,2026-03-31,Part not fully seated / cocked in fixture,F03,8,SN-11852,A,ST-1,use-as-is,closed,2026-04-14,2026-04-27,27,no,yes,,Add seating stop + seating check to work instruction
+NCR-2026-064,2026-07-23,"Clamping force varies, distorts bore",F04,7,SN-16337,C,ST-1,use-as-is,closed,2026-08-06,2026-08-14,22,no,yes,,Specify clamping force / torque-limited clamp
+NCR-2026-065,2026-07-20,Bore dirty — chips / coolant / oil residue,F01,7,SN-16986,C,ST-3,rework,closed,2026-08-03,2026-08-12,23,no,yes,,Write cleaning step into work instruction
+NCR-2026-066,2026-12-06,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-16131,B,ST-3,rework,open,2027-01-05,,,no,no,8D-2026-016,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-067,2026-09-23,Manual data-entry error,F10,7,SN-11500,B,ST-1,use-as-is,closed,2026-10-07,2026-10-06,13,no,no,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-068,2026-10-16,SPC out-of-control signal ignored,F14,9,SN-18517,A,ST-2,use-as-is,closed,2026-11-15,2026-10-28,12,no,no,8D-2026-017,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-069,2026-11-11,Manual data-entry error,F10,7,SN-17279,A,ST-2,rework,closed,2026-11-25,2026-11-25,14,no,no,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-070,2026-12-07,Part not fully seated / cocked in fixture,F03,8,SN-14068,B,ST-1,return,open,2026-12-21,,,no,no,,Add seating stop + seating check to work instruction
+NCR-2026-071,2026-08-14,Part not fully seated / cocked in fixture,F03,8,SN-14651,A,ST-2,rework,closed,2026-08-28,2026-08-16,2,no,no,,Add seating stop + seating check to work instruction
+NCR-2026-072,2026-09-12,Probe path differs between operators,F07,8,SN-15823,B,ST-2,use-as-is,closed,2026-09-26,2026-10-09,27,no,yes,,Standardise probe path in work instruction
+NCR-2026-073,2026-12-03,Good part rejected — false reject,F13,6,SN-12622,A,ST-1,use-as-is,open,2026-12-17,,,no,no,,Borderline-part rule; track false-reject rate
+NCR-2026-074,2026-12-04,Probe path differs between operators,F07,8,SN-12355,A,ST-2,use-as-is,open,2026-12-18,,,no,no,,Standardise probe path in work instruction
+NCR-2026-075,2026-09-11,Manual data-entry error,F10,7,SN-18163,B,ST-1,rework,closed,2026-09-25,2026-10-05,24,no,yes,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-076,2026-12-05,Gauge probe worn / calibration drifted,F06,9,SN-17046,B,ST-3,rework,open,2026-12-19,,,no,no,,Master-part check at shift start; recalibrate on failed check
+NCR-2026-077,2026-10-28,Manual data-entry error,F10,7,SN-11071,B,ST-2,use-as-is,open,2026-11-11,,,yes,no,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-078,2026-09-08,Bore dirty — chips / coolant / oil residue,F01,7,SN-10640,A,ST-1,rework,closed,2026-09-22,2026-10-05,27,no,yes,,Write cleaning step into work instruction
+NCR-2026-079,2026-11-29,Part not temperature-soaked,F08,7,SN-18605,C,ST-3,rework,open,2026-12-13,,,no,no,,Require soak time; log part temperature
+NCR-2026-080,2026-06-07,SPC out-of-control signal ignored,F14,9,SN-16997,C,ST-3,use-as-is,closed,2026-07-07,2026-07-01,24,no,no,8D-2026-018,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-081,2026-08-04,Part not fully seated / cocked in fixture,F03,8,SN-16735,A,ST-1,use-as-is,closed,2026-08-18,2026-08-06,2,no,no,,Add seating stop + seating check to work instruction
+NCR-2026-082,2026-11-03,SPC out-of-control signal ignored,F14,9,SN-18580,C,ST-2,use-as-is,open,2026-12-03,,,yes,no,8D-2026-019,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-083,2026-11-09,Manual data-entry error,F10,7,SN-13037,A,ST-3,scrap,closed,2026-11-23,2026-11-24,15,no,yes,,Gauge-to-system entry; range check 49.950-50.050 mm
+NCR-2026-084,2026-10-22,"Poor repeatability — same part, different reading on re-measure",F09,9,SN-16999,A,ST-2,rework,closed,2026-11-05,2026-11-14,23,no,yes,,Fix gauge/fixturing; re-run Gage R&R (target <10%)
+NCR-2026-085,2026-11-18,Part not temperature-soaked,F08,7,SN-10291,C,ST-1,use-as-is,open,2026-12-02,,,yes,no,,Require soak time; log part temperature
+NCR-2026-086,2026-11-15,SPC out-of-control signal ignored,F14,9,SN-18191,B,ST-1,rework,open,2026-12-15,,,no,no,8D-2026-020,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-087,2026-08-28,Wrong part measured (part mix-up),F02,8,SN-15951,A,ST-2,rework,closed,2026-09-11,2026-09-14,17,no,yes,,Scan / read back part ID before measuring
+NCR-2026-088,2026-11-07,SPC out-of-control signal ignored,F14,9,SN-17590,A,ST-2,rework,open,2026-12-07,,,no,no,8D-2026-021,Written SPC reaction plan; review X-bar chart every subgroup
+NCR-2026-089,2026-08-03,Fixture / locating pin worn,F05,8,SN-15106,B,ST-1,use-as-is,closed,2026-08-17,2026-08-17,14,no,no,,Add fixture to PM / inspection schedule
+NCR-2026-090,2026-05-30,Part not fully seated / cocked in fixture,F03,8,SN-17607,A,ST-2,use-as-is,closed,2026-06-13,2026-06-10,11,no,no,,Add seating stop + seating check to work instruction
