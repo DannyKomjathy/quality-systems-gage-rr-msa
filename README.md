@@ -1,6 +1,6 @@
 # Quality Systems Engineering — Project 1: Gage R&R / Measurement System Analysis
 
-**Status: Projects 1–2 published 2026-12-02, Projects 3–5 published 2026-12-07 — https://github.com/DannyKomjathy/quality-systems-gage-rr-msa (public).**
+**Status: Projects 1–2 published 2026-12-02, Projects 3–5 published 2026-12-07, Projects 6–8 published 2026-12-08 — https://github.com/DannyKomjathy/quality-systems-gage-rr-msa (public).**
 
 ## The question
 Can we trust the bore-diameter measurements before we blame the process?
@@ -53,3 +53,15 @@ Top risk is poor repeatability (RPN 270, S9 O6 D5), then an ignored SPC signal (
 
 ## Project 5 — Hypothesis Tests, Regression, then DOE (in `hypothesis-doe/`)
 **Published 2026-12-07.** Operators do not differ (ANOVA F = 0.256, p = 0.775, η² = 0.006); the SPC shift is real (Welch t, p = 0.00009, Cohen's d = 1.09); a trend line misses a step shift (regression vs time p = 0.429); the gauge tracks real part size (slope 1.008, R² = 0.941). Simulated 2³ DOE (seed 77, 24 runs): all three fixes help — fresh/calibrated gauge −0.0048 mm, locating fixture −0.0043 mm, standardised probe path −0.0030 mm; run at (+, +, +). The A×C interaction was assumed but **not detected** (p = 0.121) — stated as a power limit, not as "no interaction". See `hypothesis-doe/memo/one-page-memo.md`.
+
+## Project 6 — Nonconformance / CAPA System (in `capa/`)
+**Published 2026-12-08.** A model NCR/CAPA system for the same bore, every NCR tied to a PFMEA failure mode. 90 simulated NCRs (seed 202): 46 closed (51.1%), 44 open, 21 open-and-overdue (47.7% of open), 21 linked to an 8D (23.3%), median time to close 14 days. Top defects F14 (16), F03 (15), F09 (12) match the PFMEA top three. The overdue rate is owned in the memo: the 14-day due date equals the median close time. One NCR is the Project 4 8D case. See `capa/memo/one-page-memo.md`.
+
+## DMAIC Wrap-up — Projects 1–6 as One Story (in `dmaic/`)
+**Published 2026-12-08.** Retrospective DMAIC write-up reusing only Projects 1–6 numbers — no new numbers invented. Charter, phase mapping (Define → Measure Gage R&R 23.83% → Analyze SPC shift p = 0.00009 → Improve DOE best setting (+, +, +) → Control PFMEA control plan + CAPA), and a memo. Stated plainly as a portfolio write-up, **not a Green Belt credential**, and Control is a design plus verification plans, not a demonstrated result. See `dmaic/memo/one-page-memo.md`.
+
+## Project 7 — MES / Quality Data Pipeline (in `mes-pipeline/`)
+**Published 2026-12-08.** A model of the ingest → MySQL → SPC → alert → trace pipeline: 600 simulated inspections (seed 303), 592 pass / 8 fail (98.7%). A +0.012 mm shift inserted from inspection 421 was caught at subgroup 89 (first Rule 1 break and first sustained Rule 4 run), shifted-period mean +0.0111 mm. Limits frozen from baseline subgroups 1–40 (Xbarbar 50.0012, UCL 50.0247 / LCL 49.9777). No station or operator stands out. Dashboard is a Tableau / Power BI spec — no workbook is published. See `mes-pipeline/memo/one-page-memo.md`.
+
+## Project 8 — Internal Audit / ISO 9001 Tracker (in `audit-tracker/`)
+**Published 2026-12-08.** A model internal-audit program: 18 checklist items across 17 ISO 9001:2015 clauses, 15 simulated findings (seed 404) — 2 major, 8 minor, 5 observations; 9 verified closed (60.0%), 1 closed pending verification, 5 open, 1 overdue. Both majors are verified closed; the overdue finding is the missing reaction-plan entry for the subgroup 19 Rule 1 break (PFMEA RPN 216). Model audit only — **no ISO 9001 certification is claimed**. See `audit-tracker/memo/one-page-memo.md`.
