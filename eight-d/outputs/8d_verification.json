@@ -1,0 +1,29 @@
+{
+  "note": "SIMULATED. Shift was inserted in Project 2 (+0.012 mm, subgroups 18-20). This 8D is a walkthrough, not a real investigation.",
+  "n_measurements": 125,
+  "subgroup_19_mean_mm": 50.0131,
+  "subgroup_19_beyond_ucl": true,
+  "xbar_ucl_mm": 50.0108,
+  "xbar_lcl_mm": 49.9846,
+  "subgroup_means_18_20_mm": {
+    "18": 50.0046,
+    "19": 50.0131,
+    "20": 50.005
+  },
+  "mean_baseline_subgroups_1_17_mm": 49.9966,
+  "mean_shift_subgroups_18_20_mm": 50.0075,
+  "shift_mm": 0.0109,
+  "mean_stable_excl_18_20_mm": 49.9963,
+  "rbar_mm": 0.0227,
+  "nelson_rule1_subgroups": [
+    19
+  ],
+  "capability_quoted": {
+    "Cp": 1.7,
+    "Cpk": 1.63,
+    "Pp": 1.53,
+    "Ppk": 1.46,
+    "stable_only_Cp": 1.64,
+    "stable_only_Cpk": 1.52
+  }
+}
