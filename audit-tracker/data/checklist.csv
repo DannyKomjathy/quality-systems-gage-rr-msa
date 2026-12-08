@@ -1,0 +1,19 @@
+checklist_id,iso_9001_clause,clause_name,checkpoint
+C01,4.4,Quality management system and its processes,"Inspection process is defined, with inputs, outputs and sequence"
+C02,5.1,Leadership and commitment,Management reviews quality performance and provides resources for the gauge fix
+C03,6.1,Actions to address risks and opportunities,Risks from the PFMEA (F09/F14/F03) have actions with owners
+C04,6.2,Quality objectives and planning to achieve them,A measurable objective exists for Gage R&R (e.g. <10% on re-run)
+C05,7.1.5,Monitoring and measuring resources,Gauge is calibrated; master-part check done at shift start
+C06,7.1.5,Monitoring and measuring resources,"Gage R&R study exists and its result (marginal) is acted on, not filed"
+C07,7.2,Competence,Inspectors are trained to the standardised probe path
+C08,7.5,Documented information,"Work instruction matches current practice (seating check, cleaning, soak)"
+C09,8.1,Operational planning and control,Control plan is followed: X-bar/R chart reviewed every subgroup
+C10,8.4,"Control of externally provided processes, products and services",Gauge / fixture suppliers are evaluated; calibration supplier is controlled
+C11,8.5.1,Control of production and service provision,"Seating, clamping and cleaning are controlled as the work instruction requires"
+C12,8.5.2,Identification and traceability,"Every measurement links to a part serial, station and operator"
+C13,8.6,Release of products and services,No part is released on a single borderline reading
+C14,8.7,Control of nonconforming outputs,"Nonconforming parts are held, dispositioned, and recorded as NCRs"
+C15,9.1,"Monitoring, measurement, analysis and evaluation",SPC data is analysed; out-of-control signals trigger the reaction plan
+C16,9.2,Internal audit,"Internal audits are planned, carried out and recorded"
+C17,10.2,Nonconformity and corrective action,Corrective actions address the cause and are checked for recurrence
+C18,10.3,Continual improvement,"Improvement from the DOE (best setting) is put into practice, not just reported"
