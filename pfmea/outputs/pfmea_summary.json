@@ -1,0 +1,61 @@
+{
+  "characteristic": "Bore diameter (mm)",
+  "nominal": 50.0,
+  "lsl": 49.95,
+  "usl": 50.05,
+  "note": "SIMULATED portfolio study. Ratings are assessed judgement, grounded in Projects 1-2 where stated. No Tesla / supplier / customer data.",
+  "n_rows": 14,
+  "top_rpn": [
+    {
+      "id": "F09",
+      "failure_mode": "Poor repeatability \u2014 same operator, same part, different reading on re-measure",
+      "S": 9,
+      "O": 6,
+      "D": 5,
+      "rpn": 270
+    },
+    {
+      "id": "F14",
+      "failure_mode": "SPC out-of-control signal ignored \u2014 process shift continues (subgroups 18-20)",
+      "S": 9,
+      "O": 4,
+      "D": 6,
+      "rpn": 216
+    },
+    {
+      "id": "F03",
+      "failure_mode": "Part not fully seated / cocked in the fixture",
+      "S": 8,
+      "O": 6,
+      "D": 4,
+      "rpn": 192
+    },
+    {
+      "id": "F08",
+      "failure_mode": "Part not temperature-soaked \u2014 thermal expansion",
+      "S": 7,
+      "O": 4,
+      "D": 6,
+      "rpn": 168
+    },
+    {
+      "id": "F07",
+      "failure_mode": "Probe path / number of points differs between operators",
+      "S": 8,
+      "O": 5,
+      "D": 4,
+      "rpn": 160
+    }
+  ],
+  "max_rpn": 270,
+  "severity_10_rows": [
+    "F12"
+  ],
+  "severity_9_rows": [
+    "F09",
+    "F14",
+    "F06"
+  ],
+  "rpn_threshold_note": "RPN is a ranking aid only. Severity 9-10 rows (F06, F09, F12, F14) need action even at a moderate RPN.",
+  "control_plan_rows": 6
+}
